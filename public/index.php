@@ -1,8 +1,11 @@
+
 <?php
 session_start();
 $config = require __DIR__.'/../private/config.php';
 $staging = $config['staging'];
-if ($staging) { header('X-Robots-Tag: noindex, nofollow, noarchive'); if (!$config['review_password'] || !hash_equals($config['review_password'], $_SERVER['PHP_AUTH_PW'] ?? '') || ($_SERVER['PHP_AUTH_USER'] ?? '') !== 'review') { header('WWW-Authenticate: Basic realm="Aim High Life Review"'); http_response_code(401); exit('Private review.'); } }
+if ($staging) {
+    header('X-Robots-Tag: noindex, nofollow, noarchive');
+}
 header('X-Content-Type-Options: nosniff'); header('Referrer-Policy: strict-origin-when-cross-origin'); header('X-Frame-Options: DENY');
 function e($s){return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');}
 $pages=['home'=>'Home','about'=>'About Us','pillars'=>'Our Pillars','projects'=>'Projects','contact'=>'Contact Us'];
