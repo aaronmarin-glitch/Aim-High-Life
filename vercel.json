@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "outputDirectory": "vercel-static",
+  "buildCommand": "mkdir -p vercel-static && cp -R public/. vercel-static/ && find vercel-static -type f ! -iname '*.css' ! -iname '*.js' ! -iname '*.png' ! -iname '*.jpg' ! -iname '*.jpeg' ! -iname '*.webp' ! -iname '*.avif' ! -iname '*.svg' ! -iname '*.ico' ! -iname '*.woff2' ! -name 'robots.txt' -delete",
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.9.0",
+      "includeFiles": "{private/**,public/**}"
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      },
+      "continue": true
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/index.php"
+    }
+  ]
+}
