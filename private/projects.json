@@ -1,0 +1,271 @@
+{
+  "pillars": {
+    "economic": {
+      "name": "Economic Opportunity",
+      "headline": "Opportunity Changes Everything.",
+      "summary": "Helping individuals build financial independence through skills, entrepreneurship and access to meaningful employment opportunities.",
+      "icon": "↗",
+      "focus": [
+        "Workforce development",
+        "Entrepreneurship education",
+        "Women’s economic empowerment",
+        "Financial literacy",
+        "Sustainable livelihoods and rural enterprise"
+      ]
+    },
+    "infrastructure": {
+      "name": "Community Infrastructure",
+      "headline": "Stronger Communities Begin With Strong Foundations.",
+      "summary": "Supporting access to essential resources, safe environments and resilient community facilities.",
+      "icon": "⌂",
+      "focus": [
+        "Clean water and sanitation",
+        "Community facilities",
+        "Digital connectivity",
+        "Safe housing improvements",
+        "Environmental resilience and conservation"
+      ]
+    },
+    "health": {
+      "name": "Health & Wellbeing",
+      "headline": "Health Is the Foundation of Hope.",
+      "summary": "Promoting healthier lives through improved access to healthcare, preventive services and community wellness initiatives.",
+      "icon": "♡",
+      "focus": [
+        "Community healthcare accessibility",
+        "Preventive health education",
+        "Maternal and childhood wellbeing",
+        "Nutrition and food security",
+        "Mental health and psychosocial support"
+      ]
+    },
+    "education": {
+      "name": "Education & Youth Development",
+      "headline": "Education Opens Doors That Last a Lifetime.",
+      "summary": "Expanding opportunities through education, technology and personal development.",
+      "icon": "▤",
+      "focus": [
+        "Educational access and school retention",
+        "Digital literacy",
+        "STEM education",
+        "Scholarships and vocational development",
+        "Youth mentoring and leadership"
+      ]
+    },
+    "safety": {
+      "name": "Community Safety & Protection",
+      "headline": "Every Person Deserves to Feel Safe.",
+      "summary": "Supporting safer communities through prevention, youth engagement, humanitarian assistance and protection for vulnerable individuals.",
+      "icon": "◇",
+      "focus": [
+        "Youth violence prevention",
+        "Human trafficking prevention and survivor support",
+        "Child protection",
+        "Community-based mentoring and sports",
+        "Disaster preparedness and humanitarian assistance"
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "1",
+      "pillar": "economic",
+      "name": "Pathways to Employment",
+      "summary": "Workforce training, career preparation and employment readiness for underserved young adults.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "2",
+      "pillar": "economic",
+      "name": "Women Building Futures",
+      "summary": "Entrepreneurship education, professional skills and sustainable economic opportunities for women.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "3",
+      "pillar": "economic",
+      "name": "Rural Enterprise Development",
+      "summary": "Supporting skills, sustainable production and business development opportunities for rural communities.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "4",
+      "pillar": "economic",
+      "name": "Digital Skills for Tomorrow",
+      "summary": "Digital literacy, technology competencies and responsible AI education to expand economic opportunities.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "5",
+      "pillar": "economic",
+      "name": "Financial Empowerment Initiative",
+      "summary": "Financial education, budgeting and responsible money management for underserved families and entrepreneurs.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "6",
+      "pillar": "infrastructure",
+      "name": "Clean Water, Healthy Communities",
+      "summary": "Potential improvements to drinking water access, sanitation and community water resilience.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "7",
+      "pillar": "infrastructure",
+      "name": "Connected Communities",
+      "summary": "Expanding digital connectivity and access to technology in underserved communities.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "8",
+      "pillar": "infrastructure",
+      "name": "Safe Homes, Strong Families",
+      "summary": "Supporting essential housing repairs and safer living environments for vulnerable families.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "9",
+      "pillar": "infrastructure",
+      "name": "Community Spaces for Opportunity",
+      "summary": "Developing or improving shared community facilities for education, training and humanitarian services.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "10",
+      "pillar": "infrastructure",
+      "name": "Resilient Communities & Natural Resources",
+      "summary": "Supporting environmental restoration, watershed protection and community resilience.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "11",
+      "pillar": "health",
+      "name": "Healthcare Closer to Home",
+      "summary": "Supporting qualified local organizations working to improve access to essential healthcare services.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "12",
+      "pillar": "health",
+      "name": "Healthy Mothers, Healthy Beginnings",
+      "summary": "Maternal health education, newborn wellbeing and family health support.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "13",
+      "pillar": "health",
+      "name": "Nourishing Futures",
+      "summary": "Nutrition education and food security initiatives benefiting vulnerable individuals and families.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "14",
+      "pillar": "health",
+      "name": "Prevention for a Healthier Tomorrow",
+      "summary": "Community health education and evidence-based preventive health initiatives.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "15",
+      "pillar": "health",
+      "name": "Hope and Emotional Wellbeing",
+      "summary": "Supporting qualified organizations providing mental health resources and psychosocial assistance.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "16",
+      "pillar": "education",
+      "name": "Learning Without Limits",
+      "summary": "Expanding educational resources and learning opportunities for underserved students.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "17",
+      "pillar": "education",
+      "name": "Technology for Every Student",
+      "summary": "Improving access to educational technology and digital learning resources.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "18",
+      "pillar": "education",
+      "name": "Future Innovators Academy",
+      "summary": "Promoting science, technology, engineering and mathematics education among young people.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "19",
+      "pillar": "education",
+      "name": "Scholarships for Opportunity",
+      "summary": "Supporting educational access and vocational learning for students facing financial barriers.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "20",
+      "pillar": "education",
+      "name": "Tomorrow’s Leaders",
+      "summary": "Youth mentoring, personal development, leadership education and school-retention support.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "21",
+      "pillar": "safety",
+      "name": "Safe Futures for Youth",
+      "summary": "Youth engagement, violence prevention and positive community development opportunities.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "22",
+      "pillar": "safety",
+      "name": "Freedom and Dignity",
+      "summary": "Supporting qualified organizations working to prevent human trafficking and assist survivors.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "23",
+      "pillar": "safety",
+      "name": "Protecting Childhood",
+      "summary": "Child protection, safeguarding education and support for vulnerable children.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "24",
+      "pillar": "safety",
+      "name": "Sports for a Better Future",
+      "summary": "Using structured sports, mentoring and recreational opportunities to promote positive youth development.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    },
+    {
+      "id": "25",
+      "pillar": "safety",
+      "name": "Communities Prepared to Thrive",
+      "summary": "Disaster preparedness, community resilience and humanitarian assistance for vulnerable populations.",
+      "status": "Proposed — Under Development",
+      "details": {}
+    }
+  ]
+}
